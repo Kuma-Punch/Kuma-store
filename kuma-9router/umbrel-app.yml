@@ -1,0 +1,28 @@
+---
+manifestVersion: 2
+id: kuma-store-9router
+name: "9Router"
+tagline: Self-hosted router & proxy manager
+icon: https://raw.githubusercontent.com/Gabrielsv01/umbrel-store-custom/main/gabriel-store-9router/icon.svg
+category: Networking
+version: "1.0.12"
+port: 5151
+description: >-
+  9Router is a self-hosted routing and proxy management tool
+  with Kuma Community App Store integration. Data is persisted 
+  under the app data directory using Docker volumes.
+
+developer: Kuma
+website: https://github.com/Gabrielsv01/umbrel-store-custom/gabriel-store-9router
+submitter: Gabriel Vieira
+submission: https://github.com/Gabrielsv01/umbrel-store-custom
+repo: https://github.com/Gabrielsv01/umbrel-store-custom
+support: https://github.com/Gabrielsv01/umbrel-store-custom/issues
+gallery: []
+releaseNotes: >-
+  Adapted for Kuma Community App Store with enhanced reliability and persistence.
+
+dependencies: []
+path: ""
+defaultUsername: "9router"
+defaultPassword: ""

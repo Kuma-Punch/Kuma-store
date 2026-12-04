@@ -1,0 +1,15 @@
+version: "3.8"
+
+services:
+  9router:
+    image: decolua/9router:0.5.123
+    container_name: 9router
+    ports:
+      - "5151:20128"
+    environment:
+      - DATA_DIR=/app/data
+    volumes:
+      # Kuma Storage driver (persistent volume)
+      # This uses kuma storage, similar to Umbrel's approach
+      - "${APP_DATA_DIR}/data:/app/data"
+    restart: unless-stopped
