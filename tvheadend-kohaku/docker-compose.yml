@@ -9,9 +9,13 @@ services:
       - PGID=1000
       - TZ=Etc/UTC
     volumes:
-      - /home/user/appdata/tvheadend:/config
-      - /mnt/storage/recordings:/recordings
+      - tvheadend_config:/config
+      - tvheadend_recordings:/recordings
     ports:
       - 9981:9981
       - 9982:9982
     restart: unless-stopped
+
+volumes:
+  tvheadend_config:
+  tvheadend_recordings:
