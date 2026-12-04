@@ -1,0 +1,11 @@
+id: "kuma"
+name: "Kuma App Store"
+description: "Community app store for Umbrel - TVHeadend and hello world apps"
+owner: getumbrel
+icon: https://avatars.githubusercontent.com/u/140875396?s=200&v=4
+category: Apps
+version: "1.0.0"
+
+apps:
+  - tvheadend-kohaku-configarr
+  - kuma-hello-world
