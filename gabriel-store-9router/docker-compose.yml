@@ -1,0 +1,13 @@
+version: "3.7"
+
+services:
+  9router:
+    image: decolua/9router:0.5.123
+    container_name: 9router
+    ports:
+      - "5151:20128"
+    environment:
+      - DATA_DIR=/app/data
+    volumes:
+      - /home/user/appdata/gabriel-store-9router:/app/data
+    restart: unless-stopped

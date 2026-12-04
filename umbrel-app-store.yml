@@ -4,3 +4,4 @@ name: "Kuma" # App Store Name - will show as "Kuma App Store"
 # Additional apps in this store (not their own manifest files):
 # - tvheadend-kohaku/umbrel-app.yml (TVHeadend app)
 # - sparkles-hello-world/umbrel-app.yml (Hello World app)
+# - gabriel-store-9router/umbrel-app.yml (Proxy & Gateway Server app)
