@@ -12,6 +12,6 @@ A simple hello world app for Umbrel Community App Store testing and development 
 developer: Kuma-Punch
 website: https://github.com/Kuma-Punch/Kuma-store
 submitter: Kuma-Punch
-submission: https://github.com/Kuma-Punch/Kuma-store/tree/master/sparkles-hello-world
+submission: https://github.com/Kuma-Punch/Kuma-store/tree/master/kuma-default-umbrel/sparkles-hello-world/umbrel-app.yml
 repo: https://github.com/getumbrel/umbrel-hello-world-app
 support: https://github.com/getumbrel/umbrel-hello-world-app/issues
