@@ -1,0 +1,17 @@
+manifestVersion: 1
+id: kuma-default-umbrel
+name: Default Umbrel App
+tagline: Kuma Store template app
+icon: https://svgur.com/i/mvA.svg
+category: Development
+version: "1.0.0"
+port: 4000
+description: |
+This is the default placeholder app for Kuma App Store.
+
+developer: Kuma-Punch
+website: https://github.com/Kuma-Punch/Kuma-store
+submitter: Kuma-Punch
+submission: https://github.com/Kuma-Punch/Kuma-store/tree/master/kuma-default-umbrel
+repo: https://github.com/getumbrel/umbrel-hello-world-app
+support: https://github.com/getumbrel/umbrel-hello-world-app/issues

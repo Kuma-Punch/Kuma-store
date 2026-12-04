@@ -1,0 +1,17 @@
+manifestVersion: 1
+id: sparkles-hello-world
+name: Hello World
+tagline: Simple hello world app
+icon: https://svgur.com/i/mvA.svg
+category: Development
+version: "1.0.0"
+port: 3000
+description: |
+A simple hello world app for Umbrel Community App Store testing and development purposes.
+
+developer: Kuma-Punch
+website: https://github.com/Kuma-Punch/Kuma-store
+submitter: Kuma-Punch
+submission: https://github.com/Kuma-Punch/Kuma-store/tree/master/sparkles-hello-world
+repo: https://github.com/getumbrel/umbrel-hello-world-app
+support: https://github.com/getumbrel/umbrel-hello-world-app/issues
