@@ -1,0 +1,6 @@
+id: "kuma" # App Store ID - Kuma Community App Store
+name: "Kuma" # App Store Name - will show as "Kuma App Store"
+
+# Additional apps in this store (not their own manifest files):
+# - kuma-tvheadend-kohaku/umbrel-app.yml (TVHeadend app)
+# - sparkles-hello-world/umbrel-app.yml (Hello World app)
