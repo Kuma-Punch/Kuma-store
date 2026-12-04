@@ -3,7 +3,7 @@ manifestVersion: 2
 id: kuma-store-9router
 name: "9Router"
 tagline: Self-hosted router & proxy manager
-icon: https://raw.githubusercontent.com/Gabrielsv01/umbrel-store-custom/main/gabriel-store-9router/icon.svg
+icon: https://github.com/Kuma-Punch/Kuma-store/blob/master/kuma-9router/icon.svg
 category: Networking
 version: "1.0.12"
 port: 5151
@@ -12,17 +12,17 @@ description: >-
   with Kuma Community App Store integration. Data is persisted 
   under the app data directory using Docker volumes.
 
-developer: Kuma
-website: https://github.com/Gabrielsv01/umbrel-store-custom/gabriel-store-9router
-submitter: Gabriel Vieira
-submission: https://github.com/Gabrielsv01/umbrel-store-custom
-repo: https://github.com/Gabrielsv01/umbrel-store-custom
-support: https://github.com/Gabrielsv01/umbrel-store-custom/issues
+developer: decolua
+website: https://hub.docker.com/r/decolua/9router
+submitter: Kuma-Punch
+submission: https://github.com/Kuma-Punch/Kuma-store
+repo: https://github.com/Kuma-Punch/Kuma-store
+support: https://github.com/Kuma-Punch/Kuma-store/issues
 gallery: []
 releaseNotes: >-
   Adapted for Kuma Community App Store with enhanced reliability and persistence.
 
 dependencies: []
 path: ""
-defaultUsername: "9router"
+defaultUsername: ""
 defaultPassword: ""
