@@ -8,4 +8,3 @@ version: "1.0.0"
 
 apps:
   - tvheadend-kohaku-configarr
-  - kuma-hello-world
